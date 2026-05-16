@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SkillSpace - Dashboard Pesanan</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Inter:wght@700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="sidebar-layout">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <h2>Menu</h2>
+                <i class="fa-solid fa-bars" id="menu-icon-sidebar"></i>
+            </div>
+            
+            <nav class="sidebar-nav">
+                <a href="post-skill.html" class="sidebar-item">
+                    <i class="fa-solid fa-square-plus"></i>
+                    <span>Post Skill</span>
+                </a>
+                <a href="dashboard-pesanan.html" class="sidebar-item active">
+                    <i class="fa-solid fa-chart-simple"></i>
+                    <span>Dashboard</span>
+                </a>
+                <a href="profil-freelancer.html" class="sidebar-item">
+                    <i class="fa-solid fa-user"></i>
+                    <span>Profil</span>
+                </a>
+            </nav>
+            
+            <div class="sidebar-footer">
+                <a href="homepage.html" class="sidebar-item home-item">
+                    <span>Home</span>
+                    <i class="fa-solid fa-house"></i>
+                </a>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="sidebar-main-content">
+            <div class="dp-inner-container">
+                <!-- Header Dashboard Pesanan -->
+                <div class="dp-header-section">
+                    <i class="fa-solid fa-clipboard-list dp-header-icon"></i>
+                    <div class="dp-header-text">
+                        <h2 class="dp-title">Dashboard Pesanan</h2>
+                        <p class="dp-subtitle">Kelola semua pesanan jasa yang Anda buat</p>
+                    </div>
+                </div>
+
+                <!-- Status Cards -->
+                <div class="dp-status-cards">
+                    <div class="status-card sc-semua">
+                        <i class="fa-solid fa-bag-shopping sc-icon"></i>
+                        <div class="sc-info">
+                            <span class="sc-label">Semua Pesanan</span>
+                            <strong class="sc-value">12</strong>
+                        </div>
+                    </div>
+                    <div class="status-card sc-diproses">
+                        <i class="fa-regular fa-clock sc-icon"></i>
+                        <div class="sc-info">
+                            <span class="sc-label">Diproses</span>
+                            <strong class="sc-value">3</strong>
+                        </div>
+                    </div>
+                    <div class="status-card sc-selesai">
+                        <i class="fa-regular fa-circle-check sc-icon"></i>
+                        <div class="sc-info">
+                            <span class="sc-label">Selesai</span>
+                            <strong class="sc-value">7</strong>
+                        </div>
+                    </div>
+                    <div class="status-card sc-dibatalkan">
+                        <i class="fa-regular fa-circle-xmark sc-icon"></i>
+                        <div class="sc-info">
+                            <span class="sc-label">Dibatalkan</span>
+                            <strong class="sc-value">2</strong>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tabel Pesanan -->
+                <div class="dp-table-container">
+                    <table class="dp-table">
+                        <thead>
+                            <tr>
+                                <th style="text-align: left;">Nama Jasa</th>
+                                <th>Klien</th>
+                                <th>Tanggal</th>
+                                <th>Status</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <!-- Baris 1 -->
+                            <tr>
+                                <td>
+                                    <div class="dp-jasa-cell">
+                                        <div class="dp-jasa-img-placeholder"><i class="fa-solid fa-laptop-code"></i></div>
+                                        <div class="dp-jasa-details">
+                                            <strong>Copywriting - Jasa</strong>
+                                            <span>Paket Premium</span>
+                                        </div>
+                                    </div>
+                                </td>
+                                <td>
+                                    <div class="dp-client-cell">
+                                        <div class="dp-client-avatar"><i class="fa-solid fa-user"></i></div>
+                                        <span>Naura Khairani</span>
+                                    </div>
+                                </td>
+                                <td class="dp-center">12 April 2026</td>
+                                <td class="dp-center"><span class="dp-pill pill-diproses">Diproses</span></td>
+                            </tr>
+                            <!-- Baris 2 -->
+                            <tr>
+                                <td>
+                                    <div class="dp-jasa-cell">
+                                        <div class="dp-jasa-img-placeholder"><i class="fa-solid fa-microphone"></i></div>
+                                        <div class="dp-jasa-details">
+                                            <strong>Voice Over</strong>
+                                            <span>Paket Premium</span>
+                                        </div>
+                                    </div>
+                                </td>
+                                <td>
+                                    <div class="dp-client-cell">
+                                        <div class="dp-client-avatar"><i class="fa-solid fa-user"></i></div>
+                                        <span>Alif Dirgantara</span>
+                                    </div>
+                                </td>
+                                <td class="dp-center">12 April 2026</td>
+                                <td class="dp-center"><span class="dp-pill pill-selesai">Selesai</span></td>
+                            </tr>
+                            <!-- Baris 3 -->
+                            <tr>
+                                <td>
+                                    <div class="dp-jasa-cell">
+                                        <div class="dp-jasa-img-placeholder"><i class="fa-solid fa-pen-nib"></i></div>
+                                        <div class="dp-jasa-details">
+                                            <strong>Desain Logo</strong>
+                                            <span>Paket Premium</span>
+                                        </div>
+                                    </div>
+                                </td>
+                                <td>
+                                    <div class="dp-client-cell">
+                                        <div class="dp-client-avatar"><i class="fa-solid fa-user"></i></div>
+                                        <span>Rafli Mahendra</span>
+                                    </div>
+                                </td>
+                                <td class="dp-center">14 April 2026</td>
+                                <td class="dp-center"><span class="dp-pill pill-selesai">Selesai</span></td>
+                            </tr>
+                            <!-- Baris 4 -->
+                            <tr>
+                                <td>
+                                    <div class="dp-jasa-cell">
+                                        <div class="dp-jasa-img-placeholder"><i class="fa-solid fa-keyboard"></i></div>
+                                        <div class="dp-jasa-details">
+                                            <strong>Data Entry</strong>
+                                            <span>Paket Premium</span>
+                                        </div>
+                                    </div>
+                                </td>
+                                <td>
+                                    <div class="dp-client-cell">
+                                        <div class="dp-client-avatar"><i class="fa-solid fa-user"></i></div>
+                                        <span>Vania Arsylia</span>
+                                    </div>
+                                </td>
+                                <td class="dp-center">17 April 2026</td>
+                                <td class="dp-center"><span class="dp-pill pill-dibatalkan">Dibatalkan</span></td>
+                            </tr>
+                            <!-- Baris 5 -->
+                            <tr>
+                                <td>
+                                    <div class="dp-jasa-cell">
+                                        <div class="dp-jasa-img-placeholder"><i class="fa-solid fa-video"></i></div>
+                                        <div class="dp-jasa-details">
+                                            <strong>Editing Videografi</strong>
+                                            <span>Paket Premium</span>
+                                        </div>
+                                    </div>
+                                </td>
+                                <td>
+                                    <div class="dp-client-cell">
+                                        <div class="dp-client-avatar"><i class="fa-solid fa-user"></i></div>
+                                        <span>Biru Adhikara</span>
+                                    </div>
+                                </td>
+                                <td class="dp-center">19 April 2026</td>
+                                <td class="dp-center"><span class="dp-pill pill-selesai">Selesai</span></td>
+                            </tr>
+                        </tbody>
+                    </table>
+
+                    <!-- Pagination -->
+                    <div class="dp-pagination-container">
+                        <span class="dp-showing-text">Menampilkan 5 dari 12 pesanan</span>
+                        <div class="dp-pagination">
+                            <span class="dp-page-num active">1</span>
+                            <span class="dp-page-num">2</span>
+                            <span class="dp-page-num">3</span>
+                            <span class="dp-page-num"><i class="fa-solid fa-chevron-right"></i></span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <!-- Script Interaktif JS untuk Sidebar -->
+    <script>
+        const sidebar = document.querySelector('.sidebar');
+        const menuIconSidebar = document.querySelector('#menu-icon-sidebar');
+        
+        menuIconSidebar.addEventListener('click', function () {
+            sidebar.classList.toggle('collapsed');
+        });
+    </script>
+</body>
+</html>
